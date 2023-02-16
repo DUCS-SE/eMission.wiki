@@ -1,3 +1,5 @@
 Welcome to the eMission wiki!
 
-This wiki will contain the information about the project.
+What is eMission?
+
+eMission is a mobile application designed to help people track their personal impact on the environment.
