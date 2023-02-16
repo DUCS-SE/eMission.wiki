@@ -78,7 +78,7 @@ Our mobile app will make the public more aware of their carbon footprint. We wan
 
 A risk we could run into is accidentally spreading false calculations to our users. We will do proper research to give an accurate number for our users’ carbon footprints. If we do not safely store user data, then we could have a risk of a data breach. This includes user credentials and their carbon footprint data. Also, we need to safely authenticate our users, so that a user does not hack into another user’s account. After deployment, there is a risk of defects. 
 
-Definition of the term “done.” 
+# Definition of the term “done.” 
 
 A sprint will be finished once all the sprint’s goals are completed in working condition. If working conditions are not yet applicable, then the sprint is done if the work is finished to the point that we predetermined. Once a final debriefing discussion is held at the end of the sprint, we will make sure that all the work for the sprint is complete. 
 
