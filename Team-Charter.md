@@ -1,4 +1,4 @@
-C3J Team Charter 
+# C3J Team Charter 
 
 # Team Setup 
 
