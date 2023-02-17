@@ -40,3 +40,4 @@
 * As a challenge admin, I want to set how long the challenge will last, so that I have the choice of hosting days long, week-long, or month-long challenges. 
 
 * As a challenge admin, I want to spotlight accomplished users so that the community around the application is supportive 
+
