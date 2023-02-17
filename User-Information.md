@@ -41,5 +41,5 @@
 
 * As a challenge admin, I want to spotlight accomplished users so that the community around the application is supportive 
 
-![emission](https://user-images.githubusercontent.com/78003140/219515911-93f789ee-1657-4e05-81c4-2f55d0ce25da.png)
+![emission-3](https://user-images.githubusercontent.com/78003140/219516112-46d487b7-a902-43d5-96fb-0c6433e99f09.png)
 
