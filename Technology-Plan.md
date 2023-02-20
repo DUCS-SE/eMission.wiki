@@ -5,19 +5,21 @@
 
 *Mobile App Technologies*
 
-| | Experience Rating | 
+| Experience | Rating | 
 |-----------|:--------:|
-| iOS | None |
-| Android | Tutorial|
+| React Native | Tutorial |
+| Android Studio | None |
+| Flutter | None |
 
 ---
 
 *Map Technologies*
 
-| | Experience Rating | 
+| Experience | Rating | 
 |-----------|:--------:|
-| iOS | None |
-| Android | Tutorial|
+| Google Maps | None |
+| Apple Maps | None |
+| MapBox | None |
 
 ---
 
