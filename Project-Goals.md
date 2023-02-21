@@ -1,5 +1,3 @@
-### Project Goals
-
 ## Teamwork
 
 * We want to learn how to work together efficiently as a team. 
