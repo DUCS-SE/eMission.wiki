@@ -14,6 +14,8 @@ source, or from a project constraint. A defect or a constraint is not a risk.
   - Any user inputs are validated, filtered, and sanitized to prevent potential attacks.
 *  Insecure Design
    - Ensuring all features are properly implemented and tested to prevent misuse.
+* Security Misconfiguration
+   - Ensuring all security measures are properly configured, default credentials changed, and property security hardening across all aspects of the application.
 * Incorrect Car Emission Data
   - Emission data is properly calculated, to prevent incorrect statistics.
 
