@@ -58,7 +58,7 @@ The Risk analysis that follows is based upon the analysis on the following page.
 | ID| Technical Risk| Mitigation|
 | ------------- |:-------------:|----:|
 | Tech: R-1| Limited experience using mobile app technologies| - |
-|Tech: R-2    | centered      | M |
+|Tech: R-2    | centered      | - |
 | Tech: R-3 | are neat      | - |
 | Tech: R-4 | are neat      | - |
 | Tech: R-5 | are neat      | - |
