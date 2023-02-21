@@ -7,5 +7,10 @@ source, or from a project constraint. A defect or a constraint is not a risk.
 
 ## Potential Threats
 * Broken Access Control
-  - Only the correct users can act within their role's permissions
+  - Only the correct users can act within their role's permissions.
+* Cryptographic Failures
+  - Any data we have is properly secured and stored.
+* Injection
+  - Any user inputs are validated, filtered, and sanitized to prevent potential attacks.
 * Incorrect Car Emission Data
+  - Emission data is properly calculated, to prevent incorrect statistics.
