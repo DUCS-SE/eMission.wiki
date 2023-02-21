@@ -14,3 +14,7 @@
 
 * Prioritize and evaluate our business goals and match them with product goals.
 
+## Software Design
+
+* Plan our mobile app's  software architecture. 
+
