@@ -26,11 +26,11 @@ The Risk analysis that follows is based upon the analysis on the following page.
 | ------------- |:-------------:|:-----:|:-----:| ----:|
 | Tech: R-1| Limited experience using mobile app technologies| - | H | H |
 | Tech: R-2 | Team is not experienced using Map technologies. (Android Studio, Flutter, Iconic Framework) | - | H | H |
-| Tech: R-3 | Emission calculations are inaccurate. | M| M | M |
-| Tech: R-4 | Any data we have is properly secured and stored. | M| M | M |
-| Tech: R-5 | Inadequate testing does not cover requirements. | M| M | M |
-| Tech: R-6 | Developers have limited time to work due to other classes. | M| M | M |
-| Tech: R-7 | The application is at risk of an injection attack | H | - | - |
+| Tech: R-3 | Emission calculations are inaccurate. | H | H | H |
+| Tech: R-4 | Any data we have is not properly secured or stored. | H | H | H |
+| Tech: R-5 | Inadequate testing does not cover requirements. | M | H | M |
+| Tech: R-6 | Developers have limited time to work due to other classes. | L | - | M |
+| Tech: R-7 | The application is at risk of an injection attack | H | H | H |
 
 *Risk Mitigation PLan*
 
