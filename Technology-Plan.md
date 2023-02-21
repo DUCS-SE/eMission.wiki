@@ -10,6 +10,7 @@
 | React Native | Tutorial |
 | Android Studio | None |
 | Flutter | None |
+| Iconic Framework | None |
 
 ---
 
@@ -27,8 +28,9 @@
 
 | | Experience Rating | 
 |-----------|:--------:|
-| iOS | None |
-| Android | Tutorial|
+| HTML | Extensive |
+| Javascript | Extensive |
+| JQuery Mobile | Moderate |
 
 ---
 
@@ -36,7 +38,7 @@
 
 | | Experience Rating | 
 |-----------|:--------:|
-| iOS | None |
-| Android | Tutorial|
+| N/A | N/A |
+| N/A | N/A |
 
 ---
