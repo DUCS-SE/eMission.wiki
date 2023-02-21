@@ -41,14 +41,27 @@ source, or from a project constraint. A defect or a constraint is not a risk.
 ## Risk Analysis
 The Risk analysis that follows is based upon the analysis on the following page. [Risk Analysis Worksheet](https://bitbucket.org/odhkrteam/odhkrdesign/wiki/SysInceptionRAWorksheet.md)
 
-Technical Risk Severity
-
-ID &nbsp; Technical Risk &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  Bus-Mkt &nbsp; Bus-Usrs &nbsp; Bus-Val
-
-
+*Technical Risk Severity*
 
 | ID| Technical Risk| Bus-Mkt| Bus-Usrs|Bus-Val|
 | ------------- |:-------------:|:-----:|:-----:| ----:|
-| col 3 is      | right-aligned | M|||
-| col 2 is      | centered      |   M|
-| zebra stripes | are neat      |    M|
+| Tech: R-1| Limited experience using mobile app technologies| - | H | H |
+|Tech: R-2    | centered      | M | M | M |
+| Tech: R-3 | are neat      | M| M | M |
+| Tech: R-4 | are neat      | M| M | M |
+| Tech: R-5 | are neat      | M| M | M |
+| Tech: R-6 | are neat      | M| M | M |
+| Tech: R-7 | are neat      | M| M | M |
+
+*Risk Mitigation PLan*
+
+| ID| Technical Risk| Mitigation|
+| ------------- |:-------------:|----:|
+| Tech: R-1| Limited experience using mobile app technologies| - |
+|Tech: R-2    | centered      | M |
+| Tech: R-3 | are neat      | - |
+| Tech: R-4 | are neat      | - |
+| Tech: R-5 | are neat      | - |
+| Tech: R-6 | are neat      | - |
+| Tech: R-7 | are neat      | - |
+
