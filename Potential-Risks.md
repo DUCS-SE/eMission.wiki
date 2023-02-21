@@ -13,6 +13,6 @@ source, or from a project constraint. A defect or a constraint is not a risk.
 * Injection
   - Any user inputs are validated, filtered, and sanitized to prevent potential attacks.
 *  Insecure Design
-  - Ensuring all features are properly implemented and tested to prevent misuse.
+   - Ensuring all features are properly implemented and tested to prevent misuse.
 * Incorrect Car Emission Data
   - Emission data is properly calculated, to prevent incorrect statistics.
