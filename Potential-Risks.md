@@ -25,22 +25,22 @@ The Risk analysis that follows is based upon the analysis on the following page.
 | ID| Technical Risk| Bus-Mkt| Bus-Usrs|Bus-Val|
 | ------------- |:-------------:|:-----:|:-----:| ----:|
 | Tech: R-1| Limited experience using mobile app technologies| - | H | H |
-|Tech: R-2    | centered      | M | M | M |
-| Tech: R-3 | are neat      | M| M | M |
-| Tech: R-4 | are neat      | M| M | M |
-| Tech: R-5 | are neat      | M| M | M |
-| Tech: R-6 | are neat      | M| M | M |
-| Tech: R-7 | are neat      | M| M | M |
+| Tech: R-2    | Team is not experienced using Map technologies.      | - | H | H |
+| Tech: R-3 | Emission calculations are inaccurate. | M| M | M |
+| Tech: R-4 | Any data we have is properly secured and stored.     | M| M | M |
+| Tech: R-5 | Inadequate testing does not cover requirements.      | M| M | M |
+| Tech: R-6 | Developers have limited time to work due to other classes.     | M| M | M |
+| Tech: R-7 | The application is at risk of an injection attack | H | - | - |
 
 *Risk Mitigation PLan*
 
 | ID| Technical Risk| Mitigation|
 | ------------- |:-------------:|----:|
-| Tech: R-1| Limited experience using mobile app technologies| - |
-|Tech: R-2    | centered      | - |
-| Tech: R-3 | are neat      | - |
-| Tech: R-4 | are neat      | - |
-| Tech: R-5 | are neat      | - |
-| Tech: R-6 | are neat      | - |
-| Tech: R-7 | are neat      | - |
+| Tech: R-1| Limited experience using mobile app technologies |- |
+|Tech: R-2    | Team is not experienced using Map technologies. | - |
+| Tech: R-3 | Emission calculations are inaccurate. | - |
+| Tech: R-4 | Any data we have is properly secured and stored. | - |
+| Tech: R-5 | Inadequate testing does not cover requirements. | - |
+| Tech: R-6 | Developers have limited time to work due to other classes. | - |
+| Tech: R-7 | The application is at risk of an injection attack. | - |
 
