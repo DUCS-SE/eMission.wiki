@@ -9,7 +9,7 @@ Another goal is to expand the user base of the app by targeting a wide range of 
 eMission will also be designed to generate revenue through various means, such as charging for premium features, selling advertising space, or promoting eco-friendly products and services.
 
 ## Foster Partnerships
-The app could be designed to foster partnerships with other companies and organizations that share a commitment to sustainability and eco-friendliness. For example, the app could partner with car manufacturers, public transportation providers, or even local governments to offer incentives for eco-friendly behavior.
+The app could be designed to foster partnerships with other companies and organizations that share a commitment to sustainability and eco-friendliness. For example, the app could partner with car manufacturers, public transportation providers, or even local governments to offer incentives for eco-friendly behavior. This could also work by collecting user data for advertisers and partnerships.
 
 ## Promote Education and Awareness 
 The app can be designed to promote education and awareness about the importance of sustainability and eco-friendliness. This can include providing users with tips and resources for reducing their carbon footprint, sharing news and updates about environmental issues, and highlighting the impact of individual actions on the environment.
