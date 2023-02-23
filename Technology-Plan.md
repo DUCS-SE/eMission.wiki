@@ -3,42 +3,21 @@
 ---
 
 
-*Mobile App Technologies*
-
-| Experience | Rating | 
-|-----------|:--------:|
+| Technology | Experience Rating | 
+|:-----------|:--------|
+| *Mobile App Technologies*| |
 | React Native | Tutorial |
 | Android Studio | None |
 | Flutter | None |
 | Iconic Framework | None |
-
----
-
-*Map Technologies*
-
-| Experience | Rating | 
-|-----------|:--------:|
+|*Map Technologies*| | 
 | Google Maps | None |
 | Apple Maps | None |
 | MapBox | None |
-
----
-
-*Application and Web Development*
-
-| | Experience Rating | 
-|-----------|:--------:|
+|*Application and Web Development* || 
 | HTML | Extensive |
 | Javascript | Extensive |
 | JQuery Mobile | Moderate |
-
----
-
-*Web Server Scripting*
-
-| | Experience Rating | 
-|-----------|:--------:|
+| *Web Server Scripting* |  | 
 | N/A | N/A |
 | N/A | N/A |
-
----
