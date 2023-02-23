@@ -4,22 +4,22 @@
 
 | *Screens/Reports* | *Complexity* | *Object Points*| *Notes* |
 | :------------- |:-------------|:-------------|:-----|
-| User Dashboard    | right-aligned | $1600 | |
-| Challenges Update     | centered      |   $12 | |
-| Group Home Page | are neat      |    $1 | |
-| Group Management  | are neat      |    $1 | |
+| User Dashboard    | simple | 2 | |
+| Challenges Update     | difficult |   4 | |
+| Group Home Page | medium |    1 | |
+| Group Management  | medium |    2 | |
 | **_Subscreens_** | ---------------- | ------------ | -------------------------------------------- |
-| Profile/Settings     | right-aligned | $1600 | |
-| Leaderboards      | centered      |   $12 | |
-| Mileage Input (Drop down)     | right-aligned | $1600 | |
-| Active Challenge List      | centered      |   $12 | |
-| Driving Button | are neat      |    $1 | |
-| Groups      | right-aligned | $1600 | |
-| Friends      | centered      |   $12 | |
-| Suggested Challenges List  | are neat      |    $1 | |
-| *Screen Total*     | right-aligned | $1600 | |
+| Profile/Settings     | simple | 1 | |
+| Leaderboards      | simple |   2 | |
+| Mileage Input (Drop down)     | simple | 1 | |
+| Active Challenge List      | medium |   4 | |
+| Driving Button | simple |    1 | |
+| Groups      | medium| 2 | |
+| Friends      | medium |   2 | |
+| Suggested Challenges List  | simple |    1 | |
+| *Screen Total*     | | 23 | |
 | **3GL Modules** | ------------| ------------ | --------------------------------------------|
-| Map Modules   | right-aligned | $1600 | |
-| Server Modules     | centered      |   $12 | |
-| *3GL Total* | are neat      |    $1 | |
-| **Total Object Points**     | | 84 | Total Object Points for the Project. |
+| Map Modules   | 1 | 10 | |
+| Server Modules     | 2@10      |   20 | |
+| *3GL Total* |       |    30 | |
+| **Total Object Points**     | | 53 | Total Object Points for the Project. |
