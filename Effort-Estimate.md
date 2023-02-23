@@ -4,20 +4,20 @@
 
 | *Screens/Reports* | *Complexity* | *Object Points*| *Notes* |
 | :------------- |:-------------|:-------------|:-----|
-| User Dashboard    | simple | 2 | |
-| Challenges Update     | difficult |   4 | |
-| Group Home Page | medium |    1 | |
-| Group Management  | medium |    2 | |
+| User Dashboard    | simple | 2 | Eco-Friendly Score, Current challenges, badges |
+| Challenges Update     | difficult |   4 | Challenges List, Badges Preview  |
+| Group Home Page | medium |    1 | Leaderboard, recent spotlight, list, input group link, search for public groups  |
+| Group Management  | medium |    2 | Extra features on group page, set challenges, invite users  |
 | **_Subscreens_** | ---------------- | ------------ | -------------------------------------------- |
-| Profile/Settings     | simple | 1 | |
-| Leaderboards      | simple |   2 | |
-| Mileage Input (Drop down)     | simple | 1 | |
-| Active Challenge List      | medium |   4 | |
-| Driving Button | simple |    1 | |
-| Groups      | medium| 2 | |
-| Friends      | medium |   2 | |
-| Suggested Challenges List  | simple |    1 | |
-| *Screen Total*     | | 23 | |
+| Profile/Settings     | simple | 1 | Display user info and settings options  |
+| Leaderboards      | simple |   2 | Access group data, display on group home page, regional leaderboard  |
+| Mileage Input (Drop down)     | simple | 1 | Input Mileage as INT, submit to calculate emissions  |
+| Active Challenge List      | medium |   4 | Check box, input data, update score, tag for group challenge  |
+| Driving Button | simple |    1 | Drop down option on challenge update page  |
+| Groups      | medium| 2 | Toggle between groups, direct to homepage  |
+| Friends      | medium |   2 | Check friend’s data, find new friends  |
+| Suggested Challenges List  | simple |    1 | List of challenges a user can add  |
+| *Screen Total*     | | 23 | Total object points for the screens.   |
 | **3GL Modules** | ------------| ------------ | --------------------------------------------|
 | Map Modules   | 1 | 10 | |
 | Server Modules     | 2@10      |   20 | |
