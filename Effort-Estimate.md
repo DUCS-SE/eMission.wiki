@@ -35,3 +35,5 @@ Assumptions
 * Effort Estimate in person months (PM)
   - Effort(PM) = (53 * (1-(0/100))) /13 = 4.07 person months
 * Effort in Calendar Schedule
+  - Development Team @ 5 hours per week
+  - 20 hours (5x4) per month on the project
