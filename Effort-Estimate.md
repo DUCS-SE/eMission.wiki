@@ -8,7 +8,7 @@
 | Challenges Update     | difficult |   4 | Challenges List, Badges Preview  |
 | Group Home Page | medium |    1 | Leaderboard, recent spotlight, list, input group link, search for public groups  |
 | Group Management  | medium |    2 | Extra features on group page, set challenges, invite users  |
-| **_Subscreens_** | -------------- | ------------ | ---------------------------------------------- |
+| **_Subscreens_** | ------------- | ------------ | ---------------------------------------------- |
 | Profile/Settings     | simple | 1 | Display user info and settings options  |
 | Leaderboards      | simple |   2 | Access group data, display on group home page, regional leaderboard  |
 | Mileage Input (Drop down)     | simple | 1 | Input Mileage as INT, submit to calculate emissions  |
