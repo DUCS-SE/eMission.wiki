@@ -23,7 +23,7 @@ The Risk analysis that follows is based upon the analysis on the following page.
 *Technical Risk Severity*
 
 | ID| Technical Risk| Bus-Mkt| Bus-Usrs|Bus-Val|
-| ------------- |:-------------:|:-----:|:-----:| ----:|
+| :------------- |:-------------|:-----|:-----| :----|
 | Tech: R-1| Limited experience using mobile app technologies| - | H | H |
 | Tech: R-2 | Team is not experienced using Map technologies. (Android Studio, Flutter, Iconic Framework) | - | H | H |
 | Tech: R-3 | Emission calculations are inaccurate. | H | H | H |
@@ -35,7 +35,7 @@ The Risk analysis that follows is based upon the analysis on the following page.
 *Risk Mitigation PLan*
 
 | ID| Technical Risk| Mitigation|
-| ------------- |:-------------:|----:|
+| :------------- |:-------------|:----|
 | Tech: R-1| Limited experience using mobile app technologies |Schedule time to work through online tutorials of technologies. |
 |Tech: R-2    | Team is not experienced using Map technologies. (Android Studio, Flutter, Iconic Framework) | Schedule time to work through online tutorials of online technologies. |
 | Tech: R-3 | Emission calculations are inaccurate. | Deliberate calculation and testing phases.  |
