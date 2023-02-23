@@ -29,4 +29,9 @@
 
 Assumptions
 * Productivity (PROD)
-- PROD estimate is nominal (13)
+  - PROD estimate is nominal (13)
+  - Justification: experience with some technologies in the technology plan
+* No code reuse is anticipated so Adjusted Effort = Nominal Effort(NOP) = 53 object points
+* Effort Estimate in person months (PM)
+  - Effort(PM) = (53 * (1-(0/100))) /13 = 4.07 person months
+* Effort in Calendar Schedule
