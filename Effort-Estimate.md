@@ -23,3 +23,10 @@
 | Server Modules     | 2@10      |   20 | Server-side scripts for managing emission calculations and secure user base  |
 | *3GL Total* |       |    30 | Total object points for the 3GL Modules.  |
 | **Total Object Points**     | | 53 | Total Object Points for the Project. |
+
+
+### Estimate
+
+Assumptions
+* Productivity (PROD)
+- PROD estimate is nominal (13)
