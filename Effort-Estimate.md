@@ -19,7 +19,7 @@
 | Suggested Challenges List  | simple |    1 | List of challenges a user can add  |
 | *Screen Total*     | | 23 | Total object points for the screens.   |
 | **3GL Modules** | ------------| ------------ | ------------------------------------------------ |
-| Map Modules   | 1 | 10 | |
-| Server Modules     | 2@10      |   20 | |
-| *3GL Total* |       |    30 | |
+| Map Modules   | 1 | 10 | Modules requiring scripting against a map API  |
+| Server Modules     | 2@10      |   20 | Server-side scripts for managing emission calculations and secure user base  |
+| *3GL Total* |       |    30 | Total object points for the 3GL Modules.  |
 | **Total Object Points**     | | 53 | Total Object Points for the Project. |
