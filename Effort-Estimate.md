@@ -9,9 +9,8 @@
 | Group Home Page | are neat      |    $1 | |
 | Group Management  | are neat      |    $1 | |
 | **_Subscreens_** | ---------------- | ------------ | -------------------------------------------- |
-| col 3 is      | right-aligned | $1600 | |
-| col 2 is      | centered      |   $12 | |
-| zebra stripes | are neat      |    $1 | |
+| Profile/Settings     | right-aligned | $1600 | |
+| Leaderboards      | centered      |   $12 | |
 | Mileage Input (Drop down)     | right-aligned | $1600 | |
 | Active Challenge List      | centered      |   $12 | |
 | Driving Button | are neat      |    $1 | |
