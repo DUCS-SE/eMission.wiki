@@ -1,4 +1,4 @@
-# Risk
+
 
 ## What is Risk?
 Risk captures information about the impact on the purpose a product serves
