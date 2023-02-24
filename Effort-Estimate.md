@@ -25,7 +25,7 @@
 | **Total Object Points**     | | 53 | Total Object Points for the Project. |
 
 
-### Estimate
+### Effort Estimate
 
 Assumptions
 * Productivity (PROD)
