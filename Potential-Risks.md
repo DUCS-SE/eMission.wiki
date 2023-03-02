@@ -37,7 +37,7 @@ Business Goals
 | ID| Business Goals| 
 | :------------- |:-------------|
 | Bus-Mkt|   | 
-| Bus-Usrs|   | 
+| Bus-Usrs| Lack of user interest  | 
 | Bus-Val|   |  
 
 
