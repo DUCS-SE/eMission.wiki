@@ -34,7 +34,7 @@ The Risk analysis that follows is based upon the analysis on the following page.
 
 
 Business Goals
-| ID| Business Goals| |
+| ID| Business Goals| 
 | :------------- |:-------------|
 | Bus-Mkt|   | 
 | Bus-Usrs|   | 
