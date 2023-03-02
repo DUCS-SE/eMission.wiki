@@ -33,7 +33,7 @@ The Risk analysis that follows is based upon the analysis on the following page.
 | Tech: R-7 | The application is at risk of an injection attack | H | H | H |
 
 
-*Business Goals
+Business Goals
 | ID| Business Goals| |
 | :------------- |:-------------|
 | Bus-Mkt|   | 
