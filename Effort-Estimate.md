@@ -37,3 +37,4 @@ Assumptions
 * Effort in Calendar Schedule
   - Development Team @ 5 hours per week
   - 20 hours (5x4) per month on the project
+  - 32.56 months = (160 hours/person month * 4.07 person months ) / 20 hours/month
