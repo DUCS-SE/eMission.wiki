@@ -36,9 +36,10 @@ The Risk analysis that follows is based upon the analysis on the following page.
 Business Goals
 | ID| Business Goals| 
 | :------------- |:-------------|
-| Bus-Mkt|   | 
-| Bus-Usrs| Lack of user interest  | 
-| Bus-Val|   |  
+| Bus-Usrs|  Increase Userbase and general engagement  | 
+| Bus-Rev | Generate revenue through various means  | 
+| Bus-Part|  Foster Parnerships w/ organizations |  
+| Bus-Educ| Promote education and awareness |
 
 
 
