@@ -1,5 +1,4 @@
-## Effort Estimate (Not completed yet)
-
+## Effort Estimate
 ### Nominal Effort Calculation
 
 | *Screens/Reports* | *Complexity* | *Object Points*| *Notes* |
