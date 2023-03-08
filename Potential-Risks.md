@@ -24,7 +24,7 @@ The Risk analysis that follows is based upon the analysis on the following page.
 
 | ID| Technical Risk| Bus-Usrs| Bus-Rev |Bus-Part| Bus-Educ | 
 | :------------- |:-------------|:-----:|:-----:| :----:|:-------: | 
-| Tech: R-1| Limited experience using mobile app technologies. (Android Studio, Flutter, Iconic Framework)| H | H | H | M |
+| Tech: R-1| Limited experience using mobile app technologies. (Android Studio, Flutter, Ionic Framework)| H | H | H | M |
 | Tech: R-2 | Team is not experienced using location technologies.  | H | H | H | M |
 | Tech: R-3 | Emission calculations are inaccurate. | H | H | H | H |
 | Tech: R-4 | Any data we have is not properly secured or stored. | H | H | H | L |
@@ -50,7 +50,7 @@ Business Goals
 
 | ID| Technical Risk| Mitigation|
 | :------------- |:-------------|:----|
-| Tech: R-1| Limited experience using mobile app technologies |Schedule time to work through online tutorials of technologies. (Android Studio, Flutter, Iconic Framework) |
+| Tech: R-1| Limited experience using mobile app technologies |Schedule time to work through online tutorials of technologies. (Android Studio, Flutter, Ionic Framework) |
 |Tech: R-2    | Team is not experienced using Location tracking technologies.  | Schedule time to work through online tutorials of online technologies. |
 | Tech: R-3 | Emission calculations are inaccurate. | Deliberate calculation and testing phases.  |
 | Tech: R-4 | Any data we have is properly secured and stored. | Make use of Web Server and scripting tools that efficiently store product data. |
