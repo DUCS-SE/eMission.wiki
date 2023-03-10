@@ -20,7 +20,7 @@ source, or from a project constraint. A defect or a constraint is not a risk.
 ## Risk Analysis
 The Risk analysis that follows is based upon the analysis on the following page. [Risk Analysis Worksheet](https://bitbucket.org/odhkrteam/odhkrdesign/wiki/SysInceptionRAWorksheet.md)
 
-Business Goals
+eMission App Business Goals
 | ID| Business Goals| 
 | :------------- |:-------------|
 | Bus-Usrs|  Increase Userbase and general engagement  | 
@@ -28,7 +28,7 @@ Business Goals
 | Bus-Part|  Foster Parnerships w/ organizations |  
 | Bus-Educ| Promote education and awareness |
 
-Business Risks
+eMission App Business Risks
 | ID| Business Risk| Description |
 | :------------- |:-------------|:-------------|
 |Bus-R-1| Not enough people are interested in the app. | If very few people want to use the app, then the user base will not be diverse and large.|
