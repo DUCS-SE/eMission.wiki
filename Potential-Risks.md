@@ -77,6 +77,7 @@ The Risk analysis that follows is based upon the analysis on the following page.
 | Business Goal| Business Risk| ID | Technical Risk |
 | :------------- |:-------------|:-------------|:-------------|
 |Increase Userbase and general engagement| Not enough people are interested in the app. | Tech-R1, Tech-R2, Tech-R8 | Description|
+|  |
 | Generate Revenue | We make no revenue. | Tech R-3, Tech R-5 ?? | Description|
 |Foster Partnerships w/ organizations | Competition limitations. | Tech R-3 ? | Description | 
 |Promote Education and Awareness | Low reputation | Tech R-3, /n Tech R-4, /n Tech R-5, /n Tech R-6, /n Tech R-8| Description|
