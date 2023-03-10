@@ -20,7 +20,7 @@ source, or from a project constraint. A defect or a constraint is not a risk.
 ## Risk Analysis
 The Risk analysis that follows is based upon the analysis on the following page. [Risk Analysis Worksheet](https://bitbucket.org/odhkrteam/odhkrdesign/wiki/SysInceptionRAWorksheet.md)
 
-eMission Business Goals
+*eMission Business Goals*
 | ID| Business Goals| 
 | :------------- |:-------------|
 | Bus-Usrs|  Increase Userbase and general engagement  | 
@@ -28,7 +28,8 @@ eMission Business Goals
 | Bus-Part|  Foster Parnerships w/ organizations |  
 | Bus-Educ| Promote education and awareness |
 
-eMission Business Risks
+
+*eMission Business Risks*
 | ID| Business Risk| Description |
 | :------------- |:-------------|:-------------|
 |Bus-R-1| Not enough people are interested in the app. | If very few people want to use the app, then the user base will not be diverse and large.|
@@ -36,7 +37,7 @@ eMission Business Risks
 |Bus-R-3| Competition limits partnerships. | Investors or other partnerships may choose another location for their advertisements.|
 |Bus-R-4| Low reputation. | As a start-up, we are not a well known company, so we have not previous loyalty.|
 
-Ratings for eMission Business Risks
+*Ratings for eMission Business Risks*
 | ID| Business Risk| Likelihood | Impact | Severity|
 | :------------- |:-------------|:-------------|:-------------|:-------------|
 |Bus R-1| Not enough people are interested in the app. | M | H | H |
@@ -46,16 +47,16 @@ Ratings for eMission Business Risks
 
 *Technical Risk Severity*
 
-| ID| Technical Risk| Bus-Usrs| Bus-Rev |Bus-Part| Bus-Educ | 
-| :------------- |:-------------|:-----:|:-----:| :----:|:-------: | 
-| Tech: R-1| Limited experience using mobile app technologies. (Android Studio, Flutter, Ionic Framework)| H | H | H | M |
-| Tech: R-2 | Team is not experienced using location technologies.  | H | H | H | M |
-| Tech: R-3 | Emission calculations are inaccurate. | H | H | H | H |
-| Tech: R-4 | Any data we have is not properly secured or stored. | H | H | H | L |
-| Tech: R-5 | Inadequate testing does not cover requirements. | H | H | M | H |
-| Tech: R-6 | Developers have limited time to work due to time constraints | L | M | M | H |
-| Tech: R-7 | The application is at risk of an injection attack | H | H | H | H |
-| Tech: R-8 | Insufficient verification/authentication of users | H | M | L | M |
+| ID| Technical Risk| Bus-Usrs| Bus-Rev |Bus-Part| Bus-Educ | Likelihood |
+| :------------- |:-------------|:-----:|:-----:| :----:|:-------: | :-------: | 
+| Tech: R-1| Limited experience using mobile app technologies. (Android Studio, Flutter, Ionic Framework)| H | H | H | M | VH |
+| Tech: R-2 | Team is not experienced using location technologies.  | H | H | H | M | VH|
+| Tech: R-3 | Emission calculations are inaccurate. | H | H | H | H | H |
+| Tech: R-4 | Any data we have is not properly secured or stored. | H | H | H | L | M |
+| Tech: R-5 | Inadequate testing does not cover requirements. | H | H | M | H | M | 
+| Tech: R-6 | Developers have limited time to work due to time constraints | L | M | M | H | M |
+| Tech: R-7 | The application is at risk of an injection attack | H | H | H | H | M | 
+| Tech: R-8 | Insufficient verification/authentication of users | H | M | L | M | M |
 
 
 
