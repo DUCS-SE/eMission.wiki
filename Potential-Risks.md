@@ -73,8 +73,10 @@ The Risk analysis that follows is based upon the analysis on the following page.
 | Tech: R-7 | The application is at risk of an injection attack. | Follow the [OWASP](https://owasp.org/www-project-top-ten/) guidlines for preventing injection attacks and the testing protocol. |
 | Tech: R-8 | Insufficient verification/authentication of users | Using secure authentication practices. |
 
-*eMission Business Risks*
+
 | Business Goal| Business Risk| ID | Technical Risk |
 | :------------- |:-------------|:-------------|:-------------|
-|Increase Userbase and general engagement| Not enough people are interested in the app. | Tech-R1, Tech-R2, Tech-R8 | Desciprption|
-
+|Increase Userbase and general engagement| Not enough people are interested in the app. | Tech-R1, Tech-R2, Tech-R8 | Description|
+| Generate Revenue | We make no revenue. | Tech R-3, Tech R-5 ?? | Description|
+|Foster Partnerships w/ organizations | Competition limitations. | Tech R-3 ? | Description | 
+|Promote Education and Awareness | Low reputation | Tech R-3, Tech R-4, Tech R-5, Tech R-6, Tech R-8| Description|
