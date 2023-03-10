@@ -74,12 +74,15 @@ The Risk analysis that follows is based upon the analysis on the following page.
 | Tech: R-8 | Insufficient verification/authentication of users | Using secure authentication practices. |
 
 
+
+*Relationship of Technical Risk and Business Goals*
+
 | Business Goal| Business Risk| ID | Technical Risk |
 | :------------- |:-------------|:-------------|:-------------|
-| Increase Userbase and general engagement | Not enough people are interested in the app | Tech-R1 | Limited experience using mobile app technologies. |
-|  | Low reputation | Tech-R2 | Team is not experienced using location technologies. |
-|  |  | Tech-R3 | Emission calculations are inaccurate. |
-|  |  | Tech-R6 | Developers have limited time to work due to other classes. |
+| Increase Userbase and general engagement | Not enough people are interested in the app | Tech R-1 | Limited experience using mobile app technologies. |
+|  | Low reputation | Tech R-2 | Team is not experienced using location technologies. |
+|  |  | Tech R-3 | Emission calculations are inaccurate. |
+|  |  | Tech R-6 | Developers have limited time to work due to other classes. |
 | Generate Revenue | We make no revenue | Tech R-3 | Emission calculations are inaccurate. |
 |  | Not enough people are interested in the app.| Tech R-5 | Inadequate testing does not cover requirements. |
 |  | Low reputation | Tech R-7 | The application is at risk of an injection attack |
