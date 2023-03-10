@@ -60,7 +60,7 @@ The Risk analysis that follows is based upon the analysis on the following page.
 
 
 
-*Risk Mitigation PLan*
+*Risk Mitigation Plan*
 
 | ID| Technical Risk| Mitigation|
 | :------------- |:-------------|:----|
@@ -76,8 +76,17 @@ The Risk analysis that follows is based upon the analysis on the following page.
 
 | Business Goal| Business Risk| ID | Technical Risk |
 | :------------- |:-------------|:-------------|:-------------|
-|Increase Userbase and general engagement| Not enough people are interested in the app. | Tech-R1, Tech-R2, Tech-R8 | Description|
-|  |
-| Generate Revenue | We make no revenue. | Tech R-3, Tech R-5 ?? | Description|
-|Foster Partnerships w/ organizations | Competition limitations. | Tech R-3 ? | Description | 
-|Promote Education and Awareness | Low reputation | Tech R-3, /n Tech R-4, /n Tech R-5, /n Tech R-6, /n Tech R-8| Description|
+| Increase Userbase and general engagement | Not enough people are interested in the app | Tech-R1 | Limited experience using mobile app technologies. |
+|  | Low reputation | Tech-R2 | Team is not experienced using location technologies. |
+|  |  | Tech-R3 | Emission calculations are inaccurate. |
+|  |  | Tech-R6 | Developers have limited time to work due to other classes. |
+| Generate Revenue | We make no revenue | Tech R-3 | Emission calculations are inaccurate. |
+|  | Not enough people are interested in the app.| Tech R-5 | Inadequate testing does not cover requirements. |
+|  | Low reputation | Tech R-7 | The application is at risk of an injection attack |
+| Foster Partnerships w/ organizations | Competition limitations. | Tech R-1 | Limited experience using mobile app technologies. | 
+|  | Low reputation | Tech R-4 | Any data we have is not properly secured or stored. |
+|  |  | Tech R-8 | Insufficient verification/authentication of users |
+| Promote Education and Awareness | Low reputation | Tech R-1 | Limited experience using mobile app technologies. |
+|  | Not enough people are interested in the app | Tech R-2 | Team is not experienced using location technologies. |
+|  |  | Tech R-3 | Emission calculations are inaccurate. |
+
