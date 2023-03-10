@@ -33,6 +33,7 @@ Business Risks
 | :------------- |:-------------|:-------------|
 |Bus-R-1| Not enough people are interested in the app. | If very few people want to use the app, then the user base will not be diverse and large.|
 |Bus-R-2| We make no revenue from our app. | If we don't generate revenue, then we can't use that money for furthering carbon emission education.|
+|Bus-R-3| Competition limits partnerships. | Investors or other partnerships may choose another location for their advertisements.|
 
 *Technical Risk Severity*
 
