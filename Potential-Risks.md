@@ -20,6 +20,20 @@ source, or from a project constraint. A defect or a constraint is not a risk.
 ## Risk Analysis
 The Risk analysis that follows is based upon the analysis on the following page. [Risk Analysis Worksheet](https://bitbucket.org/odhkrteam/odhkrdesign/wiki/SysInceptionRAWorksheet.md)
 
+Business Goals
+| ID| Business Goals| 
+| :------------- |:-------------|
+| Bus-Usrs|  Increase Userbase and general engagement  | 
+| Bus-Rev | Generate revenue through various means  | 
+| Bus-Part|  Foster Parnerships w/ organizations |  
+| Bus-Educ| Promote education and awareness |
+
+Business Risks
+| ID| Business Risk| Description |
+| :------------- |:-------------|:-------------|
+|Bus-R-1| Not enough people are interested in the app. | If very few people want to use the app, then the user base will not be diverse and large.|
+|Bus-R-2| We make no revenue from our app. | If we don't generate revenue, then we can't use that money for furthering carbon emission education.|
+
 *Technical Risk Severity*
 
 | ID| Technical Risk| Bus-Usrs| Bus-Rev |Bus-Part| Bus-Educ | 
@@ -32,17 +46,6 @@ The Risk analysis that follows is based upon the analysis on the following page.
 | Tech: R-6 | Developers have limited time to work due to time constraints | L | M | M | H |
 | Tech: R-7 | The application is at risk of an injection attack | H | H | H | H |
 | Tech: R-8 | Insufficient verification/authentication of users | H | M | L | M |
-
-
-Business Goals
-| ID| Business Goals| 
-| :------------- |:-------------|
-| Bus-Usrs|  Increase Userbase and general engagement  | 
-| Bus-Rev | Generate revenue through various means  | 
-| Bus-Part|  Foster Parnerships w/ organizations |  
-| Bus-Educ| Promote education and awareness |
-
-
 
 
 
