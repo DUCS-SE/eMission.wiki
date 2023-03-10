@@ -39,10 +39,10 @@ eMission Business Risks
 Ratings for eMission Business Risks
 | ID| Business Risk| Likelihood | Impact | Severity|
 | :------------- |:-------------|:-------------|:-------------|:-------------|
-|Bus R-1| Not enough people are interested in the app. | M | H | H |
-|Bus R-2| We make no revenue from our app. | M | M | M |
-|Bus R-3| Competition limits partnerships. | H | M | L |
-|Bus R-4| Low reputation. | VH | H | M |
+|Bus: R-1| Not enough people are interested in the app. | M | H | H |
+|Bus: R-2| We make no revenue from our app. | M | M | M |
+|Bus: R-3| Competition limits partnerships. | H | M | L |
+|Bus: R-4| Low reputation. | VH | H | M |
 
 *Technical Risk Severity*
 
