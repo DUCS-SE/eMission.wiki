@@ -36,6 +36,14 @@ Business Risks
 |Bus-R-3| Competition limits partnerships. | Investors or other partnerships may choose another location for their advertisements.|
 |Bus-R-4| Low reputation. | As a start-up, we are not a well known company, so we have not previous loyalty.|
 
+Business Risks
+| ID| Business Risk| Likelihood | Impact | Severity|
+| :------------- |:-------------|:-------------|:-------------|:-------------|
+|Bus R-1| Not enough people are interested in the app. | M | H | H |
+|Bus R-2| We make no revenue from our app. | M | M | M |
+|Bus R-3| Competition limits partnerships. | H | M | L |
+|Bus R-4| Low reputation. | VH | H | M |
+
 *Technical Risk Severity*
 
 | ID| Technical Risk| Bus-Usrs| Bus-Rev |Bus-Part| Bus-Educ | 
