@@ -42,5 +42,6 @@
 16. As a challenge admin, I want to spotlight accomplished users so that the community around the application is supportive 
 
 ## User Case Diagram
-![emission-6](https://user-images.githubusercontent.com/78003140/220788267-e886d0bf-77d7-4c7a-9a0c-c44a569b52ff.png)
+![emission-7](https://user-images.githubusercontent.com/78003140/226770676-c90cae8c-eda4-4a7a-8269-7ef45b517504.png)
+
 
