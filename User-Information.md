@@ -9,7 +9,8 @@
 
 ## User Stories
 
-1. As an eMission User, I want to input my mileage before and after a drive, so I can receive an accurate calculation for my carbon emissions for the drive. 
+1. As an eMission User, I want to explore my carbon footprint, so I can better understand my environmental impact. 
+/t 1b. As an eMission User, I want to input my mileage before and after a drive, so I can receive an accurate calculation for my carbon emissions for the drive. 
 
 2. As an eMission User, I want to click the button to track my drive, so that I can gain a more accurate carbon emission calculation after my drive. 
 
@@ -43,5 +44,6 @@
 
 ## User Case Diagram
 
-![emission-13](https://user-images.githubusercontent.com/78003140/226770883-49752cb5-b819-495e-b480-b73b1783e975.png)
+
+![emission-14](https://user-images.githubusercontent.com/78003140/228092439-9697ea65-a322-49ad-949d-e84df8376ae1.png)
 
