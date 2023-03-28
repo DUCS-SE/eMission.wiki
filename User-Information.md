@@ -9,7 +9,7 @@
 
 ## User Stories
 
-<p>1. As an eMission User, I want to explore my carbon footprint, so I can better understand my environmental impact. <br>
+<p>### 1. As an eMission User, I want to explore my carbon footprint, so I can better understand my environmental impact. <br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1a. As an eMission User, I want to log into my account, so that I can access the app. <br>
 
@@ -23,7 +23,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1e. As an eMission User, I want to get tips for improvement, so that I can improve my rankings. <br>
 
-2. As an eMission User, I want to be able to participate in challenges, so I gain a reward.<br>
+### 2. As an eMission User, I want to be able to participate in challenges, so I gain a reward.<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2a. As an eMission User, I want to access more challenges at any time, so I can keep improving my eco friendly score at any time. <br>
 
@@ -31,7 +31,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2c. As an eMission User, I would like to be able to have a tier ranking score for my eco-friendliness, so I can keep track of my personal contribution to the environment. <br>
 
-3. As an eMission User, I would like to join a challenge group, so that I can be involved in a community of eco-friendly individuals.<br>
+### 3. As an eMission User, I would like to join a challenge group, so that I can be involved in a community of eco-friendly individuals.<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3a. As an eMission User, I would like to receive a safe invite link from a group admin, so that I can verify I am joining the correct group. <br>
 
@@ -39,13 +39,13 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 3c. As an eMission User, I would like to view member spotlights, so I can see the members in my challenge group who are a good example for the rest of the group. <br>
 
-4. As a challenge admin, I want to be able to manage members of a group, so that I can add and remove people if necessary. <br>
+### 4. As a challenge admin, I want to be able to manage members of a group, so that I can add and remove people if necessary. <br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4a.As a challenge admin, I want to control who can enter our group by a link, so that no intruders enter our challenge group.<br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4b. As a challenge admin, I want to choose what challenge to give to my group, so that it is an obtainable yet challenging goal for my group. <br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp&nbsp;&nbsp;&nbsp; 4b.1 As a challenge admin, I want to set how long the challenge will last, so that I have the choice of hosting days long, week-long, or month-long challenges. <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4b.1 As a challenge admin, I want to set how long the challenge will last, so that I have the choice of hosting days long, week-long, or month-long challenges. <br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 4c. As a challenge admin, I want to spotlight accomplished users so that the community around the application is supportive <br>
 
