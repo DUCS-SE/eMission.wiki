@@ -10,10 +10,15 @@
 ## User Stories
 
 <p>1. As an eMission User, I want to explore my carbon footprint, so I can better understand my environmental impact. <br>
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1a. As an eMission User, I want to log into my account, so that I can access the app. <br>
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1b. As an eMission User, I want to input my mileage before and after a drive, so I can receive an accurate calculation for my carbon emissions for the drive. <br>
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1c. As an eMission User, I want to click the button to track my drive, so that I can gain a more accurate carbon emission calculation after my drive. <br>
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1d. As an eMission User, I want to receive an accurate carbon emission footprint calculation, so that I know how much carbon my unique driving habits are creating.<br>
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1e. As an eMission User, I want to get tips for improvement, so that I can improve my rankings. <br>
 
 3. As an eMission User, I want to be able to participate in challenges, so I gain a reward.  
