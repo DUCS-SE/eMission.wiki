@@ -9,7 +9,8 @@
 
 ## User Stories
 
-<p>### 1. As an eMission User, I want to explore my carbon footprint, so I can better understand my environmental impact. <br>
+<p>
+### 1. As an eMission User, I want to explore my carbon footprint, so I can better understand my environmental impact. <br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 1a. As an eMission User, I want to log into my account, so that I can access the app. <br>
 
