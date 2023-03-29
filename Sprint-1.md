@@ -2,4 +2,4 @@
 
 ## Sprint Elaboration
 
-## Sprint Something else
+## Sprint Construction
