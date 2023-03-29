@@ -17,7 +17,7 @@
     * Create/Program a button
     * Learn how to access GPS data
     * Ask user for permission to access GPS data
-4. As an eMission User, I want to make sure my data is stored securely via encryption, so that hackers don't have access to my past GPS data. (34 story points)
+4. As an eMission User, I want to make sure my data is stored securely via encryption, so that hackers don't have access to my past GPS data.
     * 34 story points
     * Pick a method of encrypting data
     * Store in a database
