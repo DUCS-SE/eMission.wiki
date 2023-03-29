@@ -19,6 +19,8 @@
     * Ask user for permission to access GPS data
 4. As an eMission User, I want to make sure my data is stored securely via encryption, so that hackers don't have access to my past GPS data. (34 story points)
     * 34 story points
+    * Pick a method of encrypting data
+    * Store in a database
 
 5. As an eMission User, I want to receive an accurate carbon emission footprint calculation, so that I know ho wmuch carbon my unique driving habits are creating.
     * 8 story points
