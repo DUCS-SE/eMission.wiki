@@ -1,4 +1,4 @@
-## Sprint Inception
+## Sprint 1 Inception
 
 ### Sprint 1 User Stories
     * TOTAL STORY POINTS 220
