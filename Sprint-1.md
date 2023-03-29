@@ -1,6 +1,6 @@
 ## Sprint Inception
 
-### User Stories
+### Sprint 1 User Stories
     * TOTAL STORY POINTS 220
 
 1. As an eMission User, I want to log into my account, so that I can access the app
