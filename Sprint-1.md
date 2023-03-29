@@ -7,7 +7,7 @@
     * 13 story points
     * Create field for user info
     * Verify user info and authorize user identity
-2. As an eMissino User, I want to input  my mileage before and after a drive, so I can receive an accurate calculation for my carbon emissions for the drive (MVP Sprint Priority)
+2. As an eMission User, I want to input  my mileage before and after a drive, so I can receive an accurate calculation for my carbon emissions for the drive (MVP Sprint Priority)
     * 21 story points
     * Create field for user to input make and model of car as well as mileage
     * eMission calculation using API
