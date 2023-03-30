@@ -32,6 +32,36 @@
     * Have a database of improvements
     * Send improvements to user
 
+### Possible Vulnerablities & Security Risks
+
+---
+**Security Risk1**
+Lorem Ipsum
+
+**Ref:**
+
+---
+
+**Security Risk2**
+Lorem Ipsum
+
+**Ref:**
+
+---
+
+**Security Risk3**
+Lorem Ipsum
+
+**Ref:**
+
+---
+
+**Security Risk4**
+Lorem Ipsum
+
+**Ref:**
+
+---
 
 ## Sprint Elaboration
 
