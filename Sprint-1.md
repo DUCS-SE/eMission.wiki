@@ -1,36 +1,52 @@
 ## Sprint Inception
 
 ### Sprint Planning Poker
-    * TOTAL STORY POINTS 220
+    * TOTAL STORY POINTS 
 
-1. As an eMission User, I want to log into my account, so that I can access the app
-    * 13 story points
-    * Create field for user info
-    * Verify user info and authorize user identity
-2. As an eMission User, I want to input  my mileage before and after a drive, so I can receive an accurate calculation for my carbon emissions for the drive (MVP Sprint Priority)
-    * 21 story points
-    * Create field for user to input make and model of car as well as mileage
-    * eMission calculation using API
-    * Present results to the user
-3. As an eMission User, I want to click the button to track my drive, so that I can gain a more accurate carbon emission calculation after my drive
-    * 144 story points
-    * Create/Program a button
-    * Learn how to access GPS data
-    * Ask user for permission to access GPS data
-4. As an eMission User, I want to make sure my data is stored securely via encryption, so that hackers don't have access to my past GPS data.
-    * 34 story points
-    * Pick a method of encrypting data
-    * Store in a database
+1a. As an eMission User, I want to log into my account, so that I can access the app. Stretch for Sprint 1, begin starting on this. 
+        
+     13 story points (lower priority for this sprint) 
 
-5. As an eMission User, I want to receive an accurate carbon emission footprint calculation, so that I know how much carbon my unique driving habits are creating. (MVP Sprint Priority)
-    * 8 story points
-    * Implement emission API
-    * Collect carbon emission data
-    * Return data to user
-6. As an eMission User, I want to get tips for improvement, so that I can improve my rankings 
-    * 5 story points
-    * Have a database of improvements
-    * Send improvements to user
+     Create a UI for logging in 
+
+     Create a UI for signing up 
+
+     Decide 2-Factor authentication method (if any) 
+
+     Verify user info and authorize user identity 
+
+     Handle errors
+
+
+
+1b. As an eMission User, I want to input my mileage before and after a drive, so I can receive an accurate calculation for my carbon emissions for the drive. MVP- addresses highest risk and is the main goal of the application 
+
+    21 story points 
+
+    * Make a prototype with Figma for the calculation screen 
+
+    * Design a UI for the calculation screen 
+
+    *Find an API for calculation 
+
+    * Learn how to use the API and test it with Postman 
+
+    *Test some values once the API is working 
+
+    Display the carbon footprint data to the user
+
+
+1c. As an eMission User, I want to receive an accurate carbon emission footprint calculation, so that I know how much carbon my unique driving habits are creating. MVP 
+
+    8 story points 
+
+    Learn what a carbon footprint calculation looks like (units measured, etc.) 
+
+    Making sure the calculations are accurate 
+
+    Display the carbon footprint data to the user 
+
+    Creating a response such as “Based on your mileage, your carbon footprint for the day based on driving (their car name) for (miles) is ( ).”
 
 ### Abuse Cases
 
@@ -53,11 +69,11 @@ and program arguments, to name a few.
 
 ---
 
-**DDos Attack**
+**DoS Attack**
 
-A denial of service attempt caused from several requests to the site. 
+A denial of service attempt caused from several requests to the site. This will make our site unavailable for our users. If our system architecture cannot meet the traffic demands of our application, the system will be at a greater risk for a Denial of Service 
 
-**Ref:**
+**Ref: https://owasp.org/www-community/attacks/Denial_of_Service**
 
 ---
 
