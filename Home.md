@@ -23,6 +23,6 @@ These documents can be viewed on our wiki, which is made up of 10 section:
 - [Project Goals](https://github.com/DUCS-SE/eMission/wiki/Project-Goals)
 - [Team Charter](https://github.com/DUCS-SE/eMission/wiki/Team-Charter)
 - [Sprint 1](https://github.com/DUCS-SE/eMission/wiki/Sprint-1)
-    - Sprint Inception
+    - [Sprint Inception](https://github.com/DUCS-SE/eMission/wiki/Sprint-1#sprint-inception)
     - Sprint Elaboration
     - Sprint Construction
