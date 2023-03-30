@@ -54,9 +54,9 @@
 ---
 **Phishing Attacks**
 
-User's data could be at risk from a phishing attempt. If they click on a link that supposedly lets them join a club, their login information could be stolen.
+User's data could be at risk from a phishing attempt. If they click on a link that supposedly lets them join a eMission club or challenge, their login information could be stolen. If this attack is successful, it could lead to identy theft and financial loss for our legitimate users. To prevent this, application needs to prevent fradulent websites from opening. 
 
-**Ref:**
+**Ref: https://www.phishing.org/what-is-phishing**
 
 ---
 
@@ -80,7 +80,7 @@ A denial of service attempt caused from several requests to the site. This will 
 
 **Identification & Authorization Failures**
 
-Lorem Ipsum
+Our site may be at risks of authentification failures. This can occur if the application permits automated attacks such as credential stuffing, where the attacker has a list of valid usernames and passwords. Attackers can also brute force an automated attack. Also if our passwords are weakly hashed or encrypted. 
 
 **Ref: https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/**
 
@@ -99,14 +99,14 @@ of default accounts, unnecessary services, proper permissions, etc
 
 **Cryptographic Failures**
 
-Lorem Ipsum
+These failures can occur if the data being sent within our application is poorly encrypted or just in plain text. The user's personal information (passwords, locations, etc), could all be at risk of a cryptographic failure.  
 
 **Ref: https://owasp.org/Top10/A02_2021-Cryptographic_Failures/**
 
 ---
 **Insecure Design**
 
-Lorem Ipsum
+Insecure design is a broad category representing different weaknesses, expressed as “missing or ineffective control design.”. We differentiate between design flaws and implementation defects for a reason, they have different root causes and remediation. A secure design can still have implementation defects leading to vulnerabilities that may be exploited. One of the factors that contribute to insecure design is the lack of business risk profiling inherent in the software or system being developed, and thus the failure to determine what level of security design is required. This can be avoided by limiting resource consumption by user or service, and by writing unit and integration tests to ensure resistance to the threat model.
 
 **Ref: https://owasp.org/Top10/A04_2021-Insecure_Design/**
 
