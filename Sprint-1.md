@@ -49,7 +49,7 @@
      Handle errors
 
 
-### Abuse Cases
+### Attack Patterns & Risks
 
 ---
 **Phishing Attacks**
