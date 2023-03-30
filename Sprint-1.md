@@ -32,10 +32,44 @@
     * Have a database of improvements
     * Send improvements to user
 
-### Possible Vulnerablities & Security Risks
+### Abuse Cases
 
 ---
-**Security Risk1**
+**Phishing Attacks**
+
+User's data could be at risk from a phishing attempt. If they click on a link that supposedly lets them join a club, their login information could be stolen.
+
+**Ref:**
+
+---
+
+**SQL Injection**
+
+Hostile data is sent to an interpreter as part of a command or a query. Attacks
+can be launched against SQL, XML, OS commands, SMTP Headers, NoSQL,
+and program arguments, to name a few.
+
+**Ref: https://owasp.org/Top10/A03_2021-Injection/**
+
+---
+
+**DDos Attack**
+
+A denial of service attempt caused from several requests to the site. 
+
+**Ref:**
+
+---
+
+**Identification & Authorization Failures**
+
+Lorem Ipsum
+
+**Ref: https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/**
+
+---
+
+**Exploit a Security Misconfiguration**
 
 Lorem Ipsum
 
@@ -43,27 +77,18 @@ Lorem Ipsum
 
 ---
 
-**Security Risk2**
+**Cryptographic Failures**
 
 Lorem Ipsum
 
-**Ref:**
+**Ref: https://owasp.org/Top10/A02_2021-Cryptographic_Failures/**
 
 ---
-
-**Security Risk3**
-
-Lorem Ipsum
-
-**Ref:**
-
----
-
-**Security Risk4**
+**Insecure Design**
 
 Lorem Ipsum
 
-**Ref:**
+**Ref: https://owasp.org/Top10/A04_2021-Insecure_Design/**
 
 ---
 
