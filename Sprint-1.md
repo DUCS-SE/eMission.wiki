@@ -1,7 +1,7 @@
 ## Sprint Inception
 
 ### Sprint Planning Poker
-    * TOTAL STORY POINTS
+    TOTAL STORY POINTS: 42
 
 
 1a. As an eMission User, I want to input my mileage before and after a drive, so I can receive an accurate calculation for my carbon emissions for the drive. MVP- addresses highest risk and is the main goal of the application 
