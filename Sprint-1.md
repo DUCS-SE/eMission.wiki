@@ -1,9 +1,40 @@
 ## Sprint Inception
 
 ### Sprint Planning Poker
-    * TOTAL STORY POINTS 
+    * TOTAL STORY POINTS
 
-1a. As an eMission User, I want to log into my account, so that I can access the app. Stretch for Sprint 1, begin starting on this. 
+
+1a. As an eMission User, I want to input my mileage before and after a drive, so I can receive an accurate calculation for my carbon emissions for the drive. MVP- addresses highest risk and is the main goal of the application 
+
+    21 story points 
+
+    Make a prototype with Figma for the calculation screen 
+
+    Design a UI for the calculation screen 
+
+    Find an API for calculation 
+
+    Learn how to use the API and test it with Postman 
+
+    Test some values once the API is working 
+
+    Display the carbon footprint data to the user
+
+
+1b. As an eMission User, I want to receive an accurate carbon emission footprint calculation, so that I know how much carbon my unique driving habits are creating. MVP 
+
+    8 story points 
+
+    Learn what a carbon footprint calculation looks like (units measured, etc.) 
+
+    Making sure the calculations are accurate 
+
+    Display the carbon footprint data to the user 
+
+    Creating a response such as “Based on your mileage, your carbon footprint for the day based on driving (their car name) for (miles) is ( ).”
+
+
+1c. As an eMission User, I want to log into my account, so that I can access the app. Stretch for Sprint 1, begin starting on this. 
         
      13 story points (lower priority for this sprint) 
 
@@ -17,36 +48,6 @@
 
      Handle errors
 
-
-
-1b. As an eMission User, I want to input my mileage before and after a drive, so I can receive an accurate calculation for my carbon emissions for the drive. MVP- addresses highest risk and is the main goal of the application 
-
-    21 story points 
-
-    * Make a prototype with Figma for the calculation screen 
-
-    * Design a UI for the calculation screen 
-
-    *Find an API for calculation 
-
-    * Learn how to use the API and test it with Postman 
-
-    *Test some values once the API is working 
-
-    Display the carbon footprint data to the user
-
-
-1c. As an eMission User, I want to receive an accurate carbon emission footprint calculation, so that I know how much carbon my unique driving habits are creating. MVP 
-
-    8 story points 
-
-    Learn what a carbon footprint calculation looks like (units measured, etc.) 
-
-    Making sure the calculations are accurate 
-
-    Display the carbon footprint data to the user 
-
-    Creating a response such as “Based on your mileage, your carbon footprint for the day based on driving (their car name) for (miles) is ( ).”
 
 ### Abuse Cases
 
