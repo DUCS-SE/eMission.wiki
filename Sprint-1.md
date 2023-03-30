@@ -88,9 +88,12 @@ Lorem Ipsum
 
 **Exploit a Security Misconfiguration**
 
-Lorem Ipsum
+Either an anonymous external attacker or an authorized user exploits a
+security misconfiguration at the platform, web server, application server,
+database, or framework level. Misconfigurations include missing patches, use
+of default accounts, unnecessary services, proper permissions, etc
 
-**Ref:**
+**Ref: https://owasp.org/Top10/A05_2021-Security_Misconfiguration/**
 
 ---
 
