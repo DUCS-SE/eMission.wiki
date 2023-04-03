@@ -111,6 +111,19 @@ Insecure design is a broad category representing different weaknesses, expressed
 **Ref: https://owasp.org/Top10/A04_2021-Insecure_Design/**
 
 ---
+### Abuse Cases
+
+| **Abuse Case** | **Description** | 
+|:---------|:--------|
+|Phishing Attack | |
+| SQL Injection| | 
+| DoS Attack | | 
+| Identification & Authorization Failures | |
+| Exploit a Security Misconfiguration | | 
+| Cryptographic Failures| | 
+| Insecure Design | | 
+
+
 
 ## Sprint Elaboration
 
