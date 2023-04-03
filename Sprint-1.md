@@ -124,6 +124,34 @@ Insecure design is a broad category representing different weaknesses, expressed
 | Insecure Design | | 
 
 
+---
+
+### Technology PLan
+
+| **Technology** | **Experience Rating** | 
+|:---------|--------|
+| | |
+| | | 
+|  | | 
+| | |
+| | | 
+| | | 
+| | | 
+
+---
+
+### Risk Analysis
+
+| **Risk** | **Mitigation** | 
+|:---------|:--------|
+| | |
+| | | 
+|  | | 
+| | |
+| | | 
+| | | 
+| | | 
+
 
 ## Sprint Elaboration
 
