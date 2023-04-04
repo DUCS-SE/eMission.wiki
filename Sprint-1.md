@@ -153,6 +153,11 @@ Insecure design is a broad category representing different weaknesses, expressed
 | | | 
 
 
+---
 ## Sprint Elaboration
+
+### Abuse Case Model
+---
+
 
 ## Sprint Construction
