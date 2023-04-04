@@ -126,7 +126,8 @@ Insecure design is a broad category representing different weaknesses, expressed
 
 
 ### Abuse Case Diagram
-<img width="1024" alt="Screenshot 2023-04-04 at 6 41 07 PM" src="https://user-images.githubusercontent.com/78003140/229945931-99d228f7-37f5-4f9d-90c1-7e1aff76b644.png">
+<img width="1024" alt="Screenshot 2023-04-04 at 6 53 42 PM" src="https://user-images.githubusercontent.com/78003140/229947222-bcdf4bf1-2859-4bed-afcb-96b2f80aab8a.png">
+
 
 
 ### Technology PLan
