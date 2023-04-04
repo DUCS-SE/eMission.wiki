@@ -115,13 +115,13 @@ Insecure design is a broad category representing different weaknesses, expressed
 
 | **Abuse Case** | **Description** | 
 |:---------|:--------|
-|Phishing Attack | |
-| SQL Injection| | 
-| DoS Attack | | 
-| Identification & Authorization Failures | |
-| Exploit a Security Misconfiguration | | 
-| Cryptographic Failures| | 
-| Insecure Design | | 
+|Phishing Attack | As a phishing attacker, I want to send users a fake email to join a club, so that I can redirect them to a fake eMission website to steal data. |
+| SQL Injection| As a SQL injector, I want to input a SQL script, so that I can retrieve information from the eMission database instead of my carbon calculation. | 
+| DoS Attack | As a DoS attacker, I want to send multiple requests to the eMission database, so that it slows down service for innocent users. | 
+| Identification & Authorization Failures | As a credential stuffer, I want to use a list of known users and possible passwords, so that I can gain access to one of their accounts. |
+| Exploit a Security Misconfiguration | As a security prober, I want to exploit a security misconfiguration I found in a patch, so that I can exploit my access to their systems. | 
+| Cryptographic Failures| As a hacker, I want to exploit cryptographic failures such as unencrypted data, so that I can gain information on users. | 
+| Insecure Design | As a hacker, I want to exploit an insecure design element, so that the eMission reputation is tarnished. | 
 
 
 ---
