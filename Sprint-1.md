@@ -1,4 +1,4 @@
-## Sprint Inception
+# Sprint Inception
 
 ### Sprint Planning Poker
     TOTAL STORY POINTS: 42
@@ -163,7 +163,7 @@ Ref: https://owasp.org/Top10/A04_2021-Insecure_Design/
 
 
 ---
-## Sprint Elaboration
+# Sprint Elaboration
 
 ### Object Analysis (Inputing Mileage)
 
