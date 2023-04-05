@@ -48,10 +48,10 @@
 
      Handle errors
 
-
+---
 ### Attack Patterns & Risks
 
----
+
 **Phishing Attacks**
 
 User's data could be at risk from a phishing attempt. If they click on a link that supposedly lets them join a eMission club or challenge, their login information could be stolen. If this attack is successful, it could lead to identy theft and financial loss for our legitimate users. To prevent this, application needs to prevent fradulent websites from opening. 
@@ -129,7 +129,7 @@ Insecure design is a broad category representing different weaknesses, expressed
 <img width="1024" alt="Screenshot 2023-04-04 at 6 53 42 PM" src="https://user-images.githubusercontent.com/78003140/229947222-bcdf4bf1-2859-4bed-afcb-96b2f80aab8a.png">
 
 
-
+---
 ### Technology PLan
 
 | **Technology** | **Experience Rating** | 
@@ -146,21 +146,22 @@ Insecure design is a broad category representing different weaknesses, expressed
 
 ### Risk Analysis
 
-| **Risk** | **Mitigation** | 
-|:---------|:--------|
-| | |
-| | | 
-|  | | 
-| | |
-| | | 
-| | | 
-| | | 
+|ID | **Risk** | **Mitigation** | 
+|:---|:---------|:--------|
+| | | |
+| | | | 
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
 
 
 ---
 ## Sprint Elaboration
 
-### Abuse Case Model
+### Object Analysis (Inputing Mileage)
+
 ---
 
 
