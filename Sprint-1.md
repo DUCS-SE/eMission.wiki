@@ -172,4 +172,4 @@ _Elaboration Class Diagram_
 
 ---
 
-## Sprint Construction
+# Sprint Construction
