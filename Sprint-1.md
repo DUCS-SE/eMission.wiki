@@ -149,7 +149,9 @@ Ref: https://owasp.org/Top10/A04_2021-Insecure_Design/
 ---
 # Sprint Elaboration
 
-### Object Analysis (Inputing Mileage)
+### Object Analysis (Inputing Mileage and Receiving Carbon Calculation)
+
+![emission_diagram-2](https://user-images.githubusercontent.com/78003140/229951653-5b45556e-8f03-45be-8668-1a78924c523f.png)
 
 ---
 
