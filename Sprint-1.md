@@ -1,6 +1,6 @@
 ## Sprint Inception
 
-#### Sprint Planning Poker
+### Sprint Planning Poker
     TOTAL STORY POINTS: 42
 
 
