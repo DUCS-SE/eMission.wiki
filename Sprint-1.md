@@ -126,7 +126,7 @@ Ref: https://owasp.org/Top10/A04_2021-Insecure_Design/
 
 
 ### Abuse Case Diagram
-<img width="1024" alt="Screenshot 2023-04-04 at 6 53 42 PM" src="https://user-images.githubusercontent.com/78003140/229947222-bcdf4bf1-2859-4bed-afcb-96b2f80aab8a.png">
+![emission_diagram-3](https://user-images.githubusercontent.com/78003140/230173425-e85acf10-54e7-489a-b0bf-c4cc13d81111.png)
 
 
 ---
