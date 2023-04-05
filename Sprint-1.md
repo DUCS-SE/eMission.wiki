@@ -171,7 +171,7 @@ Ref: https://owasp.org/Top10/A04_2021-Insecure_Design/
 
 ### Design
 
-__Elaboration Class Diagram__
+_Elaboration Class Diagram_
 
 ---
 
