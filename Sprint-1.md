@@ -130,7 +130,7 @@ Ref: https://owasp.org/Top10/A04_2021-Insecure_Design/
 
 
 ---
-### Technology PLan
+### Technology Plan
 
 | Technology | Experience Rating | 
 |:-----------|:--------:|
