@@ -164,5 +164,14 @@ Insecure design is a broad category representing different weaknesses, expressed
 
 ---
 
+**Design**
+
+Elaboration Class Diagram
+
+---
+
+**Elaboration Architecture**
+
+---
 
 ## Sprint Construction
