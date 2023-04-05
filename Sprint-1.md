@@ -1,6 +1,6 @@
 ## Sprint Inception
 
-### Sprint Planning Poker
+#### Sprint Planning Poker
     TOTAL STORY POINTS: 42
 
 
@@ -52,63 +52,63 @@
 ### Attack Patterns & Risks
 
 
-**Phishing Attacks**
+Phishing Attacks
 
 User's data could be at risk from a phishing attempt. If they click on a link that supposedly lets them join a eMission club or challenge, their login information could be stolen. If this attack is successful, it could lead to identy theft and financial loss for our legitimate users. To prevent this, application needs to prevent fradulent websites from opening. 
 
-**Ref: https://www.phishing.org/what-is-phishing**
+Ref: https://www.phishing.org/what-is-phishing
 
 ---
 
-**SQL Injection**
+SQL Injection
 
 Hostile data is sent to an interpreter as part of a command or a query. Attacks
 can be launched against SQL, XML, OS commands, SMTP Headers, NoSQL,
 and program arguments, to name a few.
 
-**Ref: https://owasp.org/Top10/A03_2021-Injection/**
+Ref: https://owasp.org/Top10/A03_2021-Injection/
 
 ---
 
-**DoS Attack**
+DoS Attack
 
 A denial of service attempt caused from several requests to the site. This will make our site unavailable for our users. If our system architecture cannot meet the traffic demands of our application, the system will be at a greater risk for a Denial of Service 
 
-**Ref: https://owasp.org/www-community/attacks/Denial_of_Service**
+Ref: https://owasp.org/www-community/attacks/Denial_of_Service
 
 ---
 
-**Identification & Authorization Failures**
+Identification & Authorization Failures
 
 Our site may be at risks of authentification failures. This can occur if the application permits automated attacks such as credential stuffing, where the attacker has a list of valid usernames and passwords. Attackers can also brute force an automated attack. Also if our passwords are weakly hashed or encrypted. 
 
-**Ref: https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/**
+Ref: https://owasp.org/Top10/A07_2021-Identification_and_Authentication_Failures/
 
 ---
 
-**Exploit a Security Misconfiguration**
+Exploit a Security Misconfiguration
 
 Either an anonymous external attacker or an authorized user exploits a
 security misconfiguration at the platform, web server, application server,
 database, or framework level. Misconfigurations include missing patches, use
 of default accounts, unnecessary services, proper permissions, etc
 
-**Ref: https://owasp.org/Top10/A05_2021-Security_Misconfiguration/**
+Ref: https://owasp.org/Top10/A05_2021-Security_Misconfiguration/
 
 ---
 
-**Cryptographic Failures**
+Cryptographic Failures
 
 These failures can occur if the data being sent within our application is poorly encrypted or just in plain text. The user's personal information (passwords, locations, etc), could all be at risk of a cryptographic failure.  
 
-**Ref: https://owasp.org/Top10/A02_2021-Cryptographic_Failures/**
+Ref: https://owasp.org/Top10/A02_2021-Cryptographic_Failures/
 
 ---
-**Insecure Design**
+Insecure Design
 
 Insecure design is a broad category representing different weaknesses, expressed as “missing or ineffective control design.”. We differentiate between design flaws and implementation defects for a reason, they have different root causes and remediation. A secure design can still have implementation defects leading to vulnerabilities that may be exploited. One of the factors that contribute to insecure design is the lack of business risk profiling inherent in the software or system being developed, and thus the failure to determine what level of security design is required. This can be avoided by limiting resource consumption by user or service, and by writing unit and integration tests to ensure resistance to the threat model.
 
-**Ref: https://owasp.org/Top10/A04_2021-Insecure_Design/**
+Ref: https://owasp.org/Top10/A04_2021-Insecure_Design/
 
 ---
 ### Abuse Cases
@@ -132,15 +132,24 @@ Insecure design is a broad category representing different weaknesses, expressed
 ---
 ### Technology PLan
 
-| **Technology** | **Experience Rating** | 
-|:---------|--------|
-| | |
-| | | 
-|  | | 
-| | |
-| | | 
-| | | 
-| | | 
+| Technology | Experience Rating | 
+|:-----------|:--------:|
+| **_Mobile App Technologies_**| |
+| React Native | Tutorial |
+| Android Studio | None |
+| Flutter | None |
+| Iconic Framework | None |
+|**_Location Technologies_**| | 
+| Google Maps | None |
+| Apple Maps | None |
+| MapBox | None |
+|**_Application and Web Development_** || 
+| HTML | Extensive |
+| Javascript | Extensive |
+| JQuery Mobile | Moderate |
+| **_Web Server Scripting_** |  | 
+| SQL | Moderate |
+| MongoDB | Moderate |
 
 ---
 
@@ -160,17 +169,17 @@ Insecure design is a broad category representing different weaknesses, expressed
 ---
 ## Sprint Elaboration
 
-#### Object Analysis (Inputing Mileage)
+### Object Analysis (Inputing Mileage)
 
 ---
 
-**Design**
+### Design
 
 Elaboration Class Diagram
 
 ---
 
-**Elaboration Architecture**
+### Elaboration Architecture
 
 ---
 
