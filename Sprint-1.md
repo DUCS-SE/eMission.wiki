@@ -172,4 +172,15 @@ _Elaboration Class Diagram_
 
 ---
 
+### Sprint 1 Accpetance Plan
+
+Functionality Tested
+- lorem
+- ipsum
+
+
+Testing Methodology 
+- lorem 
+- ipsum
+
 # Sprint Construction
