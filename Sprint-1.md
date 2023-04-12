@@ -179,7 +179,7 @@ _Elaboration Class Diagram_
 ---
 
 ### Elaboration Architecture
-![elaboration_architecture](https://user-images.githubusercontent.com/93751082/231321189-9a52e765-b832-4bb9-8160-cf67e353c8c7.png)
+![image](https://user-images.githubusercontent.com/93751082/231321461-3d0a63fd-145d-4a5e-8e34-6d9651aaedac.png)
 
 ---
 
