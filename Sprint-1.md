@@ -196,4 +196,8 @@ After the completion of Sprint 1, the following functionality will be implemente
 #### Testing Methodology 
 An alpha test will be conducted by the developers to ensure that all required features have been properly implemented. For the test, the vehicles of the developers will be used. All functionality can be tested and inspected visually, and emission calculation can be manually verified.
 
+#### Tutorial Link
+
+https://www.youtube.com/watch?v=VozPNrt-LfE
+
 # Sprint Construction
