@@ -172,15 +172,17 @@ _Elaboration Class Diagram_
 
 ---
 
-### Sprint 1 Accpetance Plan
+### Sprint 1 Acceptance Plan
 
-Functionality Tested
-- lorem
-- ipsum
+#### Functionality Tested
+After the completion of Sprint 1, the following functionality will be implemented:
+- Mobile application capable of running on Android & IOS
+- Input of Mileage
+- Selection of vehicle year/make/model
+- Report of carbon footprint based on input data
 
 
-Testing Methodology 
-- lorem 
-- ipsum
+#### Testing Methodology 
+An alpha test will be conducted by the developers to ensure that all required features have been properly implemented. For the test, the vehicles of the developers will be used. All functionality can be tested and inspected visually, and emission calculation can be manually verified.
 
 # Sprint Construction
