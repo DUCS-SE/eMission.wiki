@@ -120,7 +120,7 @@ Ref: https://owasp.org/Top10/A04_2021-Insecure_Design/
 ---
 ### Abuse Cases
 
-| **Abuse Case** | **Description** | 
+| **Abuse Case** | **Abuse Case Story** | 
 |:---------|:--------|
 |Phishing Attack | As a phishing attacker, I want to send users a fake email to join a club, so that I can redirect them to a fake eMission website to steal data. |
 | SQL Injection| As a SQL injector, I want to input a SQL script, so that I can retrieve information from the eMission database instead of my carbon calculation. | 
