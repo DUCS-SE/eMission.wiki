@@ -162,6 +162,13 @@ Ref: https://owasp.org/Top10/A04_2021-Insecure_Design/
 
 ---
 
+___
+
+### Sprint 1 Inception Architecture
+![sprint1arc](https://user-images.githubusercontent.com/78003140/231317224-c25abdf5-cc38-437c-b3a4-8ae924163a77.png)
+
+___
+
 ### Design
 
 _Elaboration Class Diagram_
@@ -172,17 +179,15 @@ _Elaboration Class Diagram_
 
 ---
 
-### Sprint 1 Acceptance Plan
+### Sprint 1 Accpetance Plan
 
-#### Functionality Tested
-After the completion of Sprint 1, the following functionality will be implemented:
-- Mobile application capable of running on Android & IOS
-- Input of Mileage
-- Selection of vehicle year/make/model
-- Report of carbon footprint based on input data
+Functionality Tested
+- lorem
+- ipsum
 
 
-#### Testing Methodology 
-An alpha test will be conducted by the developers to ensure that all required features have been properly implemented. For the test, the vehicles of the developers will be used. All functionality can be tested and inspected visually, and emission calculation can be manually verified.
+Testing Methodology 
+- lorem 
+- ipsum
 
 # Sprint Construction
