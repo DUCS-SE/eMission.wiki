@@ -51,7 +51,7 @@
 ---
 ___
 
-### Sprint 1 Inception Architecture
+### Architecture for Sprint 1
 <img width="1423" alt="Screenshot 2023-04-11 at 7 38 17 PM" src="https://user-images.githubusercontent.com/78003140/231317892-156347f8-8503-4fdc-b21e-efa455064a80.png">
 
 
