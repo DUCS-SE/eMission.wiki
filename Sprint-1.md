@@ -165,7 +165,8 @@ Ref: https://owasp.org/Top10/A04_2021-Insecure_Design/
 ___
 
 ### Sprint 1 Inception Architecture
-![sprint1arc](https://user-images.githubusercontent.com/78003140/231317224-c25abdf5-cc38-437c-b3a4-8ae924163a77.png)
+<img width="1423" alt="Screenshot 2023-04-11 at 7 38 17 PM" src="https://user-images.githubusercontent.com/78003140/231317892-156347f8-8503-4fdc-b21e-efa455064a80.png">
+
 
 ___
 
