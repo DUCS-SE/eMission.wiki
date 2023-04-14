@@ -174,7 +174,8 @@ Ref: https://owasp.org/Top10/A04_2021-Insecure_Design/
 ### Design
 
 _Elaboration Class Diagram_
-![sprint1_class_diagram (1)](https://user-images.githubusercontent.com/78006078/231920562-e9683f3c-acc7-46c3-9112-fa7cfd68e36b.png)
+![sprint1_class_diagram (1)](https://user-images.githubusercontent.com/78006078/231920674-d1c3eca7-3081-417a-8391-10a3e5438e2c.png)
+
 
 ---
 
