@@ -209,7 +209,7 @@ https://www.youtube.com/watch?v=VozPNrt-LfE
 
 ### Input Mileage & View Carbon Report
 
-__Construction Sequence Diagram__
+__Sequence Diagram__
 
 
 ![](https://cdn.discordapp.com/attachments/1072376311567372320/1096251320731713627/constructionscenario-2.png)
