@@ -24,5 +24,5 @@ These documents can be viewed on our wiki, which is made up of 10 sections:
 - [Team Charter](https://github.com/DUCS-SE/eMission/wiki/Team-Charter)
 - [Sprint 1](https://github.com/DUCS-SE/eMission/wiki/Sprint-1)
     - [Sprint Inception](https://github.com/DUCS-SE/eMission/wiki/Sprint-1#sprint-inception)
-    - [Sprint Elaboration]https://github.com/DUCS-SE/eMission/wiki/Sprint-1#sprint-elaboration)
-    - [Sprint Construction]https://github.com/DUCS-SE/eMission/wiki/Sprint-1#sprint-construction)
+    - [Sprint Elaboration](https://github.com/DUCS-SE/eMission/wiki/Sprint-1#sprint-elaboration)
+    - [Sprint Construction](https://github.com/DUCS-SE/eMission/wiki/Sprint-1#sprint-construction)
