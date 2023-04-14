@@ -174,6 +174,7 @@ Ref: https://owasp.org/Top10/A04_2021-Insecure_Design/
 ### Design
 
 _Elaboration Class Diagram_
+
 ![sprint1_class_diagram (1)](https://user-images.githubusercontent.com/78006078/231920674-d1c3eca7-3081-417a-8391-10a3e5438e2c.png)
 
 
@@ -201,4 +202,15 @@ An alpha test will be conducted by the developers to ensure that all required fe
 
 https://www.youtube.com/watch?v=VozPNrt-LfE
 
+
+---
 # Sprint Construction
+
+
+### Input Mileage & View Carbon Report
+
+__Construction Sequence Diagram__
+
+
+![](https://cdn.discordapp.com/attachments/1072376311567372320/1096251320731713627/constructionscenario-2.png)
+
