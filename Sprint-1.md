@@ -214,3 +214,11 @@ https://www.youtube.com/watch?v=VozPNrt-LfE
 
 ![](https://cdn.discordapp.com/attachments/1072376311567372320/1096251320731713627/constructionscenario-2.png)
 
+
+### Design
+
+Class Design(Static Behavioral Design)
+
+![class_diagram_mediatorpattern_](https://user-images.githubusercontent.com/78006078/232937111-0c563935-ed31-48fe-b501-cf7813fa2abc.png)
+
+
