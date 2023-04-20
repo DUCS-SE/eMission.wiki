@@ -221,4 +221,8 @@ Class Design(Static Behavioral Design)
 
 ![class_diagram_mediatorpattern_](https://user-images.githubusercontent.com/78006078/232937111-0c563935-ed31-48fe-b501-cf7813fa2abc.png)
 
+UI Prototype Design
+
+![Prototype](https://user-images.githubusercontent.com/78003140/233234387-af9de202-ba83-4a2a-b6f8-3a2f361be5a0.png)
+
 
