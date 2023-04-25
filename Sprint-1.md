@@ -219,7 +219,7 @@ https://www.youtube.com/watch?v=VozPNrt-LfE
 
 Class Design(Static Behavioral Design)
 
-![class_diagram_mediatorpattern_](https://user-images.githubusercontent.com/78006078/232937111-0c563935-ed31-48fe-b501-cf7813fa2abc.png)
+![class_diagram_mediatorpattern_ (1)](https://user-images.githubusercontent.com/78006078/234419142-f1dfaa23-bd46-4c9b-84fc-efd0559f517c.png)
 
 UI Prototype Design
 
