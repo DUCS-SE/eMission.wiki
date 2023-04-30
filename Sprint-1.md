@@ -223,7 +223,7 @@ Class Design(Static Behavioral Design)
 
 UI Prototype Design
 
-![Prototype](https://user-images.githubusercontent.com/78003140/235362282-3d9d7b0d-379b-44b7-807b-57c907c2ae23.png)
+<img width="732" alt="Screenshot_2023-04-28_at_1 36 48_PM" src="https://user-images.githubusercontent.com/78003140/235362352-459e479a-2ed8-48f0-9b53-46d786eceeda.png">
 
 
 
