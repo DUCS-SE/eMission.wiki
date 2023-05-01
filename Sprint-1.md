@@ -226,9 +226,10 @@ UI Prototype Design
 <img width="732" alt="Screenshot_2023-04-28_at_1 36 48_PM" src="https://user-images.githubusercontent.com/78003140/235362352-459e479a-2ed8-48f0-9b53-46d786eceeda.png">
 
 
-### Data Design
+
+Data Design
 
 
 
 
-### Component & Deployment Design
+Component & Deployment Design
