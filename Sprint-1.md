@@ -235,3 +235,4 @@ Data for application users, as well as for their vehicles. This is stored in a S
 
 
 Component & Deployment Design
+<img width="553" alt="Screenshot 2023-05-01 at 10 30 29 AM" src="https://user-images.githubusercontent.com/78003140/235478468-93ae9315-0d95-4647-a15c-a93407b9c878.png">
