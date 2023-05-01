@@ -230,6 +230,7 @@ UI Prototype Design
 Data Design
 
 Data for application users, as well as for their vehicles. This is store on our server, with users accessing data via request from their application.
+
 ![eMissionTables](https://user-images.githubusercontent.com/77996789/235476061-1ab75642-a3f5-47b5-af46-f7890b3eeb91.png)
 
 
