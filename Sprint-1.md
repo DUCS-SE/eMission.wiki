@@ -229,7 +229,7 @@ UI Prototype Design
 
 Data Design
 
-
+![eMissionTables](https://user-images.githubusercontent.com/77996789/235476061-1ab75642-a3f5-47b5-af46-f7890b3eeb91.png)
 
 
 Component & Deployment Design
